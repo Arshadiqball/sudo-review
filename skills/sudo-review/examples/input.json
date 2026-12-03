@@ -1,0 +1,9 @@
+{
+  "schema": [
+    "/usr/bin/systemctl reload app",
+    "/usr/bin/journalctl -u app"
+  ],
+  "used": [
+    "/usr/bin/systemctl reload app"
+  ]
+}
